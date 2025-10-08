@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs / Reports
+*.txt
+logs/
+quarantine/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment (if any)
+venv/
